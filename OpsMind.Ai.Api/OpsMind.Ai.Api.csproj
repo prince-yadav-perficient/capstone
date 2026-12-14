@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="10.2.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.2.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpsMind.Ai.Application\OpsMind.Ai.Application.csproj" />
+    <ProjectReference Include="..\OpsMind.Ai.Domain\OpsMind.Ai.Domain.csproj" />
+    <ProjectReference Include="..\OpsMind.Ai.Infrastructure\OpsMind.Ai.Infrastructure.csproj" />
+    <ProjectReference Include="..\OpsMind.Ai.Models\OpsMind.Ai.Models.csproj" />
+  </ItemGroup>
+
+</Project>

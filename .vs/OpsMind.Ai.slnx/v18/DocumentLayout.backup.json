@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A787F28-F218-6E10-0BFF-1EBA6542457E}|OpsMind.Ai.Infrastructure\\OpsMind.Ai.Infrastructure.csproj|c:\\projects\\opsmind\\microservices\\opsmind-ai\\opsmind.ai.infrastructure\\services\\chatstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A787F28-F218-6E10-0BFF-1EBA6542457E}|OpsMind.Ai.Infrastructure\\OpsMind.Ai.Infrastructure.csproj|solutionrelative:opsmind.ai.infrastructure\\services\\chatstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A787F28-F218-6E10-0BFF-1EBA6542457E}|OpsMind.Ai.Infrastructure\\OpsMind.Ai.Infrastructure.csproj|c:\\projects\\opsmind\\microservices\\opsmind-ai\\opsmind.ai.infrastructure\\persistence\\contexts\\mongocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A787F28-F218-6E10-0BFF-1EBA6542457E}|OpsMind.Ai.Infrastructure\\OpsMind.Ai.Infrastructure.csproj|solutionrelative:opsmind.ai.infrastructure\\persistence\\contexts\\mongocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A787F28-F218-6E10-0BFF-1EBA6542457E}|OpsMind.Ai.Infrastructure\\OpsMind.Ai.Infrastructure.csproj|c:\\projects\\opsmind\\microservices\\opsmind-ai\\opsmind.ai.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A787F28-F218-6E10-0BFF-1EBA6542457E}|OpsMind.Ai.Infrastructure\\OpsMind.Ai.Infrastructure.csproj|solutionrelative:opsmind.ai.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D81CA3E-1342-4F81-8621-F5B2877509B0}|OpsMind.Ai.Api\\OpsMind.Ai.Api.csproj|c:\\projects\\opsmind\\microservices\\opsmind-ai\\opsmind.ai.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D81CA3E-1342-4F81-8621-F5B2877509B0}|OpsMind.Ai.Api\\OpsMind.Ai.Api.csproj|solutionrelative:opsmind.ai.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatStore.cs",
+              "DocumentMoniker": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Infrastructure\\Services\\ChatStore.cs",
+              "RelativeDocumentMoniker": "OpsMind.Ai.Infrastructure\\Services\\ChatStore.cs",
+              "ToolTip": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Infrastructure\\Services\\ChatStore.cs",
+              "RelativeToolTip": "OpsMind.Ai.Infrastructure\\Services\\ChatStore.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwFwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T10:04:16.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "OpsMind.Ai.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "OpsMind.Ai.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T10:00:59.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "OpsMind.Ai.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Api\\appsettings.Development.json",
+              "RelativeToolTip": "OpsMind.Ai.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-27T09:59:02.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MongoContext.cs",
+              "DocumentMoniker": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Infrastructure\\Persistence\\Contexts\\MongoContext.cs",
+              "RelativeDocumentMoniker": "OpsMind.Ai.Infrastructure\\Persistence\\Contexts\\MongoContext.cs",
+              "ToolTip": "C:\\Projects\\OpsMind\\MicroServices\\opsmind-ai\\OpsMind.Ai.Infrastructure\\Persistence\\Contexts\\MongoContext.cs",
+              "RelativeToolTip": "OpsMind.Ai.Infrastructure\\Persistence\\Contexts\\MongoContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T09:54:01.245Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

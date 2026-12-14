@@ -1,0 +1,34 @@
+@OpsMind.Ai.Api_HostAddress = http://localhost:5043
+
+GET {{OpsMind.Ai.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+### Evaluate labeled data and return accuracy
+POST {{OpsMind.Ai.Api_HostAddress}}/api/order-triage/evaluation
+Content-Type: multipart/form-data; boundary=LabeledCsvBoundary
+
+--LabeledCsvBoundary
+Content-Disposition: form-data; name="file"; filename="orders_dev_labeled.csv"
+Content-Type: text/csv
+
+order_id,customer_tier,text_note,status,issue_type,priority,route
+EVAL-001,premium,"Refund requested for an unused item",open,refund_request,HIGH,priya
+--LabeledCsvBoundary--
+
+### Classify actual order data and persist the upload and results
+POST {{OpsMind.Ai.Api_HostAddress}}/api/order-triage/actual-data
+Content-Type: multipart/form-data; boundary=UnlabeledCsvBoundary
+
+--UnlabeledCsvBoundary
+Content-Disposition: form-data; name="file"; filename="orders_queue.csv"
+Content-Type: text/csv
+
+order_id,customer_tier,text_note,status
+EVAL-002,standard,"The item arrived damaged",new
+--UnlabeledCsvBoundary--
+
+### Download persisted per-order audit output after processing
+GET {{OpsMind.Ai.Api_HostAddress}}/api/OrderTriage/audit/{{documentId}}
+Accept: application/json

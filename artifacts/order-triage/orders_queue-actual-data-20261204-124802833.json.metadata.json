@@ -1,0 +1,12 @@
+﻿{
+    "StartedAtUtc":  "2026-12-04T07:18:02.8469361+00:00",
+    "CompletedAtUtc":  "2026-12-04T07:19:19.5835104+00:00",
+    "Action":  "PassData",
+    "Endpoint":  "https://localhost:7151/api/order-triage/actual-data",
+    "InputFileName":  "orders_queue.csv",
+    "InputSha256":  "224DBFA5C964D2237C26214AEDA843D61314B771BE8FE18C0447F979BD12C1FE",
+    "ResponseFileName":  "orders_queue-actual-data-20261204-124802833.json",
+    "ResponseSha256":  "4970B3CF267D05D0911A4BF37C5C7DEDCA18A569B1ABE771FCC57C3DB16AE370",
+    "HttpStatus":  "200",
+    "CurlExitCode":  0
+}

@@ -1,0 +1,3 @@
+order_id,customer_tier,text_note,status
+DEMO-REFUND-001,standard,"The item is unopened and unused. I changed my mind and would like a refund.",new
+DEMO-PAYMENT-001,standard,"I was charged twice for this order. Please reverse the duplicate charge.",new

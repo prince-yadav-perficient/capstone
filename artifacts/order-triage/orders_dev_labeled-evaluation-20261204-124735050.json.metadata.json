@@ -1,0 +1,12 @@
+﻿{
+    "StartedAtUtc":  "2026-12-04T07:17:35.0639069+00:00",
+    "CompletedAtUtc":  "2026-12-04T07:17:42.8279296+00:00",
+    "Action":  "Evaluate",
+    "Endpoint":  "https://localhost:7151/api/order-triage/evaluation",
+    "InputFileName":  "orders_dev_labeled.csv",
+    "InputSha256":  "0C2A97961B6B6A0F6EAE337210780254D135DDC79A541EB3972C5C08ABA091E5",
+    "ResponseFileName":  "orders_dev_labeled-evaluation-20261204-124735050.json",
+    "ResponseSha256":  "61F392D9DD2A06E1D39F9DB36F9E3173899F88BDC2D3764D7F7EB90B0C6BCD05",
+    "HttpStatus":  "200",
+    "CurlExitCode":  0
+}

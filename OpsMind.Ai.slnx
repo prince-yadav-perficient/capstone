@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OpsMind.Ai.Api/OpsMind.Ai.Api.csproj" Id="6d81ca3e-1342-4f81-8621-f5b2877509b0" />
+  <Project Path="OpsMind.Ai.Application/OpsMind.Ai.Application.csproj" Id="27efb813-291c-4b64-b0ad-620d11de1306" />
+  <Project Path="OpsMind.Ai.Models/OpsMind.Ai.Models.csproj" />
+  <Project Path="OpsMind.Ai.Domain/OpsMind.Ai.Domain.csproj" />
+  <Project Path="OpsMind.Ai.Infrastructure/OpsMind.Ai.Infrastructure.csproj" />
+</Solution>
